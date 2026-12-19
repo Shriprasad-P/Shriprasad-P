@@ -31,7 +31,6 @@
 
 ## About
 
-- **Master of Computer Applications (MCA), 2026**, after a BCA.
 - **I care about reliable AI:** evidence-grounded answers, explicit partial-vs-complete states, automated tests and explainability.
 - **I run models locally** on Apple Silicon with MLX and Ollama, keeping data on the machine.
 - Open to **AI/ML, Generative AI and Backend** roles in Bengaluru, Hyderabad or remote in India.
