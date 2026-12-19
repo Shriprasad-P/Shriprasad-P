@@ -32,7 +32,6 @@
 ## About
 
 - **Master of Computer Applications (MCA), 2026**, after a BCA.
-- **AI/ML Intern at Merida Tech Minds (Feb–Jul 2026):** built FastAPI inference services, LLM and RAG prototypes, deterministic routing, evaluation harnesses and multimodal search pipelines.
 - **I care about reliable AI:** evidence-grounded answers, explicit partial-vs-complete states, automated tests and explainability.
 - **I run models locally** on Apple Silicon with MLX and Ollama, keeping data on the machine.
 - Open to **AI/ML, Generative AI and Backend** roles in Bengaluru, Hyderabad or remote in India.
@@ -83,7 +82,7 @@
 <details>
 <summary><b>More work</b></summary>
 
-- **Smart-Search-VLM** *(internship, private)*: multimodal image search using Apple Vision OCR, Qwen3-VL captions, Nomic/OpenCLIP embeddings and hybrid retrieval over SQLite and LanceDB.
+- **Smart-Search-VLM** *(private)*: multimodal image search using Apple Vision OCR, Qwen3-VL captions, Nomic/OpenCLIP embeddings and hybrid retrieval over SQLite and LanceDB.
 - **[developer-portfolio](https://github.com/Shriprasad-P/developer-portfolio)**: a full-stack portfolio with interactive demos (e-commerce, AI chat, task manager, algorithm visualizer).
 - **Codex-Qwen**: a local coding-agent setup running Qwen through MLX on an M4 Pro.
 
